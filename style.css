@@ -37,7 +37,7 @@ nav {
   top: 0;
   left: 50%;
   transform: translateX(-50%); /* centers it horizontally */
-  width: min(2000px, 71%);
+  width: min(75em, 100%);
   background-color: #4d9af1;
   padding: 1em;
   z-index: 1000;
@@ -50,12 +50,6 @@ nav ul{
   align-items: center;
   list-style-type: none;
   gap: 2em;
-}
-
-nav li:first-child {
-  font-family: Raleway, sans-serif;
-  font-weight: bold;
-  margin-right: auto;
 }
 
 nav a{
@@ -136,10 +130,8 @@ section h2{
   text-align: start;
   margin-left: 1.5em;
   margin-bottom: 1em;
-  font-size: 3rem;
+  font-size: 1.3rem;
 }
-
-
 
 .container {
   width: 60%;
@@ -209,10 +201,18 @@ section h2{
 
 section p {
   margin-top: 1em;
-  margin-left: 11.5em;
+  margin-left: 3em;
   margin-right: 11.5em;
   font-size: 1.25rem;
-  text-align: justify;
+  text-align: left;
+}
+
+p.project-list{
+  margin-top: 1em;
+  margin-left: 6em;
+  margin-right: 11.5em;
+  font-size: 1rem;
+  text-align: left;
 }
 
 .grid-container img {
